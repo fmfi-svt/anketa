@@ -84,7 +84,7 @@ otazky:
 # otazky ku predmetom
     - text:   Celkové hodnotenie kvality predmetu.
       text_en: Overall rating of the quality of the subject.
-      popis:  
+      popis:
       popis_en:
       kategoria:  predmety
       komentar:   No
@@ -92,38 +92,51 @@ otazky:
       position:   1
       hlavne_hodnotenie_predmetu: Yes
 
-    - text:   Ako náročná bola podľa vás preberaná látka?
-      text_en: How difficult was the course?
-      popis:  
+    - text:   Mal pre vás predmet vzdelávaciu hodnotu a prispel k vášmu rozvoju?
+      text_en: Did the course have educational value for you and contribute to your development?
+      popis:
       popis_en:
       kategoria:  predmety
       komentar:   No
       hviezdicky: No
       moznosti:
-          - text: Nepochopiteľná.
-            text_en: Incomprehensible.
+          - text: Určite áno.
+            text_en: Definitely yes.
             hodnota: 2
-          - text: Nadsadená.
-            text_en: Too difficult.
+          - text: Skôr áno.
+            text_en: Yes.
             hodnota: 1
-          - text: Akurát.
-            text_en: Just right.
-            hodnota: 0
-          - text: Nenáročná.
-            text_en: Too easy.
+          - text: Skôr nie.
+            text_en: No.
             hodnota: -1
-          - text: Triviálna.
-            text_en: Trivial.
+          - text: Určite nie.
+            text_en: Definitely not.
             hodnota: -2
       position:   2
 
-    - text:   Bol obsah predmetu pre Vás zaujímavý?
-      text_en: Was the course interesting to you?
+    - text:   Zaujali vás témy predmetu?
+      text_en: Were you interested in the topics of the course?
       popis:
       popis_en:
       kategoria:  predmety
       komentar:   No
-      hviezdicky: Yes
+      hviezdicky: No
+      moznosti:
+          - text: Vždy.
+            text_en: Always.
+            hodnota: 2
+          - text: Väčšinou áno.
+            text_en: Mostly yes.
+            hodnota: 1
+          - text: Občas.
+            text_en: Sometimes.
+            hodnota: 0
+          - text: Skoro nikdy.
+            text_en: Almost never.
+            hodnota: -1
+          - text: Nikdy.
+            text_en: Never.
+            hodnota: -2
       position:   3
 
     - text:   Aké bolo množstvo práce vzhľadom na počet kreditov?
@@ -148,13 +161,13 @@ otazky:
           - text: Pomerne malé.
             text_en: Too little.
             hodnota: -1
-          - text: Aká práca?
-            text_en: What work?
+          - text: Žiadne.
+            text_en: None.
             hodnota: -2
       position:   4
 
-    - text:   Boli jasne stanovené požiadavky a spôsob hodnotenia predmetu?
-      text_en: Were the requirements and the evaluation criteria of the course clearly defined?
+    - text:   Boli na začiatku semestra jasne zadané požiadavky na absolvovanie predmetu?
+      text_en: Were the requirements for completing the course clearly stated at the beginning of the semester?
       popis:
       popis_en:
       kategoria:  predmety
@@ -175,58 +188,53 @@ otazky:
             hodnota: -2
       position:   5
 
-    - text:   Zhruba akú časť výučby (kontaktnej a dištančnej) ste absolvovali?
-      text_en: Approximately what proportion of teaching (in-class and online) have you attended?
+    - text:   Pripravovali ste sa na predmet priebežne?
+      text_en: Did you prepare for the course continuously during the semester?
       popis:
       popis_en:
       kategoria:  predmety
       komentar:   No
       hviezdicky: No
       moznosti:
-          - text:     90-100%
-            text_en:  90-100%
-            hodnota:  100
-          - text:     60-90% 
-            text_en:  60-90%
-            hodnota:  75
-          - text:     30-60% 
-            text_en:  30-60%
-            hodnota:  45
-          - text:     10-30% 
-            text_en:  10-30%
-            hodnota:  20
-          - text:     Menej ako 10%.
-            text_en:  Less than 10%.
-            hodnota:  0
+          - text: Vždy.
+            text_en: Always.
+            hodnota: 2
+          - text: Väčšinou áno.
+            text_en: Mostly yes.
+            hodnota: 1
+          - text: Občas.
+            text_en: Sometimes.
+            hodnota: 0
+          - text: Skoro nikdy.
+            text_en: Almost never.
+            hodnota: -1
+          - text: Nikdy.
+            text_en: Never.
+            hodnota: -2
       position:   6
 
-    - text:   Odporučili by ste tento predmet ostatným študentom?
-      text_en: Would you recommend this course to other students?
+    - text:   "Váš dôvod na zapísanie tohto predmetu bol:"
+      text_en: "Your reason for enrolling in this course was:"
       popis:
       popis_en:
       kategoria:  predmety
       komentar:   No
       hviezdicky: No
       moznosti:
-          - text: Určite áno
-            text_en: Definitely yes.
-            hodnota: 2
-          - text: Skôr áno
-            text_en: Yes.
-            hodnota: 1
-          - text: Skôr nie
-            text_en: No.
-            hodnota: -1
-          - text: Určite nie
-            text_en: Definitely not.
-            hodnota: -2
+          - text: Povinnosť
+            text_en: Obligation
+          - text: Záujem
+            text_en: Interest
+          - text: Odporúčanie
+            text_en: Recommendation
+          - text: Iné
+            text_en: Other
       position:   7
 
-    - text:   Napíšte Váš názor na tento predmet. Zdôvodnite, prečo by ste ho odporúčali/neodporúčali ďalším študentom.
-      text_en: Write your opinion on this course. Please justify why you would or would not recommend the course to other students.
-      popis: >
-        Popíšte, čo by ste navrhli zmeniť v organizácii a obsahu tohto predmetu. Ktorá časť výučby nebola dostatočne pokrytá vhodným študijným materiálom. Môžete uviesť, prečo by ste ho odporúčali/neodporúčali ďalším študentom. K osobnostiam jednotlivých učiteľov sa vyjadrujte výhradne v otázkach venovaných konkrétnym učiteľom.
-      popis_en: What would you change in the organisation and content of this course? Which parts of the course were not properly covered by study materials? Please justify why you do or do not recommend the course. If you have comments regarding individual teachers, please use the space provided for that purpose in questions regarding those teachers.
+    - text:   Napíšte, o akú tému by ste ešte chceli obohatiť obsah tohto predmetu.
+      text_en: Write which topic you would like to add to the content of this course.
+      popis:
+      popis_en:
       kategoria:  predmety
       komentar:   Yes
       hviezdicky: No
@@ -244,37 +252,93 @@ otazky:
       position:   1
       hlavne_hodnotenie_ucitela: Yes
 
-    - text:   Schopnosť a ochota vyučujúceho komunikovať so študentmi a odpovedať na ich otázky.
-      text_en: Ability and willingness of the teacher to communicate with students and answer their questions.
+    - text:   Bol výklad vyučujúceho/vyučujúcej zrozumiteľný a prehľadný?
+      text_en: Was the teacher's explanation clear and well-organised?
       popis:
       popis_en:
       kategoria:  predmety_ucitel
       komentar:   No
-      hviezdicky: Yes
+      hviezdicky: No
       ucitel:     Yes
+      moznosti:
+          - text: Vždy.
+            text_en: Always.
+            hodnota: 2
+          - text: Väčšinou áno.
+            text_en: Mostly yes.
+            hodnota: 1
+          - text: Občas.
+            text_en: Sometimes.
+            hodnota: 0
+          - text: Skoro nikdy.
+            text_en: Almost never.
+            hodnota: -1
+          - text: Nikdy.
+            text_en: Never.
+            hodnota: -2
       position:   2
 
-    - text:   Ústny prejav a prezentačné zručnosti vyučujúceho.
-      text_en: Oral and presentation skills of the teacher.
+    - text:   Prichádzal(a) vyučujúci/vyučujúca na vyučovanie pripravený(á)?
+      text_en: Did the teacher come to classes prepared?
       popis:
       popis_en:
       kategoria:  predmety_ucitel
       komentar:   No
-      hviezdicky: Yes
+      hviezdicky: No
       ucitel:     Yes
+      moznosti:
+          - text: Vždy.
+            text_en: Always.
+            hodnota: 2
+          - text: Väčšinou áno.
+            text_en: Mostly yes.
+            hodnota: 1
+          - text: Občas.
+            text_en: Sometimes.
+            hodnota: 0
+          - text: Skoro nikdy.
+            text_en: Almost never.
+            hodnota: -1
+          - text: Nikdy.
+            text_en: Never.
+            hodnota: -2
       position:   3
 
-    - text:   Napíšte Váš názor alebo pripomienky k učiteľovi a jeho pôsobeniu v tomto predmete.
-      text_en: Write your comments about the teacher and his work regarding this course.
-      popis:  >
-        Zdôvodnite, prečo by ste ho odporúčali/neodporúčali.
-      popis_en: >
-        Please justify why you would or would not recommend this teacher.
+    - text:   Mohli ste s vyučujúcim/vyučujúcou počas semestra viesť konzultácie?
+      text_en: Were you able to consult with the teacher during the semester?
+      popis:
+      popis_en:
+      kategoria:  predmety_ucitel
+      komentar:   No
+      hviezdicky: No
+      ucitel:     Yes
+      moznosti:
+          - text: Áno.
+            text_en: Yes.
+            hodnota: 2
+          - text: Väčšinou áno.
+            text_en: Mostly yes.
+            hodnota: 1
+          - text: Občas.
+            text_en: Sometimes.
+            hodnota: 0
+          - text: Skoro nikdy.
+            text_en: Almost never.
+            hodnota: -1
+          - text: Nikdy.
+            text_en: Never.
+            hodnota: -2
+      position:   4
+
+    - text:   V čom podľa Vás vyučujúci(a) vyniká, čo si na ňom/nej alebo na jeho/jej predmete najviac ceníte? Máte nejaké odporúčania pre vyučujúceho/vyučujúcu k vyučovaniu jeho/jej predmetu?
+      text_en: In your opinion, what does the teacher excel at, and what do you value most about them or their course? Do you have any recommendations for the teacher regarding the teaching of their course?
+      popis:
+      popis_en:
       kategoria:  predmety_ucitel
       komentar:   Yes
       hviezdicky: No
       ucitel:     Yes
-      position:   4
+      position:   5
 
 
 # vseobecne otazky - fakulta
