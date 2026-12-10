@@ -73,7 +73,7 @@ class ImportUcitelPredmetCommand extends AbstractImportCommand {
         $insertSubject = $conn->prepare("
                     INSERT INTO Subject (code, name, slug)
                     VALUES (:code, :name, :slug)
-                    ON DUPLICATE KEY UPDATE slug=slug");
+                    ON DUPLICATE KEY UPDATE name=VALUES(name)");
 
         $insertTeacherSubject = $conn->prepare("
                     INSERT INTO TeachersSubjects (teacher_id, subject_id, season_id, lecturer, trainer)
