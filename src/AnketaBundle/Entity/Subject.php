@@ -94,6 +94,12 @@ class Subject {
         if ($match == 0) {
             $matches = array();
             if (preg_match("@-(Bc|Mgr)@", $zvysok, $matches) == 0) {
+                // FiF.KE/boES-08/15, FiF.KFDF/A-AboFI901/15
+                if (strpos($this->getCode(), 'FiF.') === 0 &&
+                    (preg_match('@^([a-zA-Z]{2,})-[0-9]+$@', $zvysok, $matches) ||
+                     preg_match('@^A-([a-zA-Z]{2,})[0-9]+$@', $zvysok, $matches))) {
+                    return $matches[1];
+                }
                 return self::NO_CATEGORY;
             }
             else {
